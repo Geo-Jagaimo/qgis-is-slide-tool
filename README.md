@@ -1,1 +1,1 @@
-# qgis-is-slide-tool
+# QGIS is Slide Tool
